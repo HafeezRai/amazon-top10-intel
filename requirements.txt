@@ -1,0 +1,30 @@
+# Core
+fastapi==0.110.0
+uvicorn[standard]==0.27.1
+python-dotenv==1.0.0
+pydantic==2.6.0
+pydantic-settings==2.1.0
+
+# Scraping
+httpx==0.26.0
+beautifulsoup4==4.12.3
+lxml==5.1.0
+tenacity==8.2.3
+playwright==1.57
+
+# Data Processing
+pandas==2.2.0
+numpy==1.26.3
+
+# Vector Store & Embeddings
+faiss-cpu==1.13.2
+sentence-transformers==2.3.1
+torch==2.10.0  # Required by sentence-transformers
+
+# LLM Integration
+dashscope==1.25.11  # Official Alibaba Qwen SDK
+
+# Utilities
+python-multipart==0.0.9
+loguru==0.7.2
+aiofiles==23.2.1

@@ -1,0 +1,4 @@
+asin,title,url,price,currency,rating,review_count,brand,image_url,is_sponsored,is_bestseller,is_prime,bullet_features,dimensions,weight,category
+B08N5M7S6K,Theragun Mini Handheld Massage Gun,https://www.amazon.com/dp/B08N5M7S6K,149.0,USD,4.6,12543,Theragun Mini,https://example.com/image1.jpg,False,False,True,[],,,
+B09B9SNV8L,Bob and Brad Q2 Mini Massage Gun,https://www.amazon.com/dp/B09B9SNV8L,79.0,USD,4.4,8217,Bob,https://example.com/image2.jpg,False,False,False,[],,,
+B07ZPC9Q4K,Renpho Muscle Massage Gun,https://www.amazon.com/dp/B07ZPC9Q4K,59.0,USD,4.5,45632,Renpho Muscle,https://example.com/image3.jpg,False,False,True,[],,,
